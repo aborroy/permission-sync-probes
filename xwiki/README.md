@@ -58,11 +58,12 @@ Rights matrix, 200 = can view, 401 = cannot:
 What this shows:
 
 - No rule means everyone can view, guests included.
-- An allow rule for one group denies everyone else at that level (Finance, Legal, Staff spaces).
+- An allow view rule for one group denies view to everyone else at that level (Finance, Legal, Staff spaces).
 - A deny rule for one principal does not restrict others: after a page deny for XWikiGuest, Public.WebHome
   is still open to every user.
-- Page rules beat space rules, and user rules beat group rules: on Finance.Q3 the group deny loses to the
-  user allow for bob and dave.
+- User rules beat group rules: on Finance.Q3 the page deny for Finance loses to the user allow for bob and
+  dave. Every Finance member is either allowed by name or an admin, so the fixture does not test a page rule
+  against a space rule on its own.
 - Nested spaces inherit, and nested groups work: bob and dave view Staff.WebHome through Finance.
 - Admin right overrides page denies: sync is in Finance but views Finance.Q3.
 
