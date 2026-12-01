@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<info>
+  <id>contentlake</id><name>Permission sync probe</name><summary>probe</summary><description>probe</description>
+  <version>0.0.1</version><licence>agpl</licence><author>probe</author>
+  <namespace>ContentLake</namespace><category>tools</category>
+  <dependencies><nextcloud min-version="31" max-version="31"/></dependencies>
+</info>

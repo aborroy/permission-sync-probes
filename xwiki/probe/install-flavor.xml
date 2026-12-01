@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jobRequest xmlns="http://www.xwiki.org">
+  <id>
+    <element>extension</element>
+    <element>provider</element>
+    <element>org.xwiki.platform:xwiki-platform-distribution-flavor-mainwiki/VERSION</element>
+  </id>
+  <interactive>false</interactive>
+  <remote>false</remote>
+  <verbose>true</verbose>
+  <property>
+    <key>extensions</key>
+    <value>
+      <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="xs:anyType">
+        <org.xwiki.extension.ExtensionId>
+          <id>org.xwiki.platform:xwiki-platform-distribution-flavor-mainwiki</id>
+          <version class="org.xwiki.extension.version.internal.DefaultVersion" serialization="custom">
+            <org.xwiki.extension.version.internal.DefaultVersion>
+              <string>VERSION</string>
+            </org.xwiki.extension.version.internal.DefaultVersion>
+          </version>
+        </org.xwiki.extension.ExtensionId>
+      </list>
+    </value>
+  </property>
+  <property>
+    <key>namespaces</key>
+    <value>
+      <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="xs:anyType">
+        <string>wiki:xwiki</string>
+      </list>
+    </value>
+  </property>
+</jobRequest>
